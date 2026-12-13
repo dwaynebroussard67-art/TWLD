@@ -31,6 +31,7 @@ Working document. Pins ages and dates for the book. Confirmed facts come from th
 | 25 | 2007 | Needle, whiskey (Shadow War drafts say 2001, which is wrong) | Ch. 16 |
 | 26–30 | 2008–12 | Texas, Gabriel, hand, Xanax, whiskey | Ch. 17 |
 | 33 | 2015 | Taco Bell, Valero, Christmas raid, cell | Ch. 18 |
+| — | TBD | **Recovery / Rebirth arc (post-cell)** — dad visit, Rebirthday, rehab; see §5 | Spoken 2026-11-10 · Notes 2026-02-22 · **OPEN** |
 
 ---
 
@@ -52,3 +53,23 @@ These are verbatim edits. Nothing changes until the author approves each one.
 - **Ch. 1 "thirty-four years":** this now reads as 2016, around the time of the cell. Needs one clear signal so readers don't take it as a continuity error.
 - **Shed fire versus Earl's and the first car:** the spoken account puts the fire after Earl's and the car. The "right after LTI" version needs to be settled.
 - **Ch. 9 "by fifteen":** consistent with 1997. No change needed.
+
+---
+
+## 5. Recovery / Rebirth arc (post-cell) — from the "another AI" conversation excerpts
+
+**Status:** Not placed in the book yet. **Source:** the batch of excerpts from a conversation with another AI that the author supplied — `TWLD-SPOKEN-2026-11-10.md` (Part Two, "the night before rehab") and `TWLD-NOTES-FROM-THE-KING.md` (nura thread, line ~15193, 2026-02-22). This is the missing tail after the age-33 cell (Ch. 18) and is the leading candidate for the outline's still-unwritten "He Came Again" / manifest chapters 27–28. **Nothing here changes locked text** — it is placed on the timeline only, pending the author's ruling.
+
+### Events (post-cell, in story order)
+- **The night before rehab — the dad visit.** Author hadn't seen his father in "26 years or 20 years" and had previously threatened to kill him. Felt he "needed to go tell him I forgave him." Drove to see him; "a miracle happened… that has fundamentally changed the way I view life." (Spoken 2026-11-10, Part Two.)
+- **The Rebirthday / entering rehab.** The dad visit was "the night before I went to rehab… about my rebirth day. And that should be in the story." Site copy in `TWLD-RECOVERY.md` (§C, "The Forgiveness Arc") names **January 12th** as the Rebirthday. Year unconfirmed. (Spoken 2026-11-10, Part Two; Recovery §C.)
+- **Trying to get back into rehab.** By 2026-02-22 the author says he is "trying to get back into the rehab. Could very soon," references a Friday night meeting at 8 o'clock and "the Warrior King" inside rehab. Implies an earlier rehab/rebirth stint precedes this date. (Notes from the King, nura ~15193.)
+
+### Open (needs the author)
+1. **26 years or 20 years** since he'd last seen his father — which?
+2. **The year of the Rebirthday.** Is January 12 the morning he left for rehab? Which year?
+3. **Where it lands in the outline.** Is this the "He Came Again" material (manifest 27–28)? Currently no chapter slot exists for it.
+4. **The miracle itself** is unnamed in the testimony ("a miracle happened… I call it a miracle and do not say what it was"). Confirm as told, or supply.
+
+### No change to locked text
+Per the standing rule, none of the above edits any verbatim manuscript. Timeline placement only; each item waits on the author's ruling before it becomes canon.
