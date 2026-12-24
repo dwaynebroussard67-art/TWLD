@@ -151,4 +151,37 @@ This register is that list.
 
 ---
 
+## 6. UPDATES ADDED 2026-12-24 (from PR #9 archive, PR #10 audit, and `a-note-from-the-king.md`)
+
+Nothing above was altered. These new entries record what arrived or was audited on 2026-12-24.
+
+### A. New chronology conflict to rule on (added 2026-12-24)
+
+| What clashes | Sources | How to resolve (no prose changed) |
+|---|---|---|
+| **2013 prison entry / Sept 5, 2013 vow / Sebastian age 8 & Gabriel age 5 / 10-year sentence vs. 2015 arrest/cell at age 33** | `source-snapshots/twld-conversation-2026-12-13/01-raw-dictation.md` (Seg. 3, 5, 6) vs. `TWLD-TIMELINE.md` (§1–§2) | **MEMORY VARIANCE / HOLE (dates to confirm).** Both are preserved verbatim. Confirm actual arrest/sentencing year (2013 vs. 2015), birth year (1982?), Sebastian's and Gabriel's birth years, and 10-year sentence release year. |
+
+### B. New testimony received from PR #9 (`twld-conversation-archive.zip`, dictated 2026-12-13)
+
+Parts of Hole #7 ("The entire post-cell book") now have first-person verbatim dictation in `source-snapshots/twld-conversation-2026-12-13/01-raw-dictation.md` (Segments 2–8): 10-year sentence; Sebastian 8 & Gabriel 5 at entry; 8-month parish-jail window visit (Gabriel screaming/scratching glass); second conversation with God / ultimatum prayer; DOC transfer 2 weeks later; 186 IQ test; Allen Correctional (Jupiter) → Mercury C1; **September 5, 2013** vow at church call (1 Samuel 1 / Samuel's mother); biblical history & Christian theology under Pastor Norman Thomas Jr. (New Life International Church, Lake Charles); GED + culinary arts + general studies (Ashland University) + applied sciences (North Shore Community College, Rayburn); 90-day visits; 6 months pre-release boys say they won't live with him; release focused/cocky; Angel Bado arrives a month later; God's condition ("love her like I do"); 3 years together; **true rock bottom after rescue** (suicide methods stay redacted per `TWLD-DECISIONS.md`); waking up alive; **ladder of prayer**.
+
+**Remaining holes still open after PR #9:**
+1. The other 2 of the "5 college degrees" (only culinary arts, general studies, and applied sciences named).
+2. What came after the morning he woke up alive (how the fall resolves / "He Came Again").
+3. How the dad visit / night before rehab (`TWLD-SPOKEN-2026-11-10.md` Part Two) and the site-copy "January 12th — The Rebirthday / Thirty days of rehab" (`TWLD-RECOVERY.md` §C) fit chronologically after prison release and Angel's 3 years — and whether Jan 12th belongs in the book.
+4. Exact Friday teaching transcript (Hole #7 above).
+
+### C. Note from the King / Interlude I textual variant (added 2026-12-24)
+
+| What clashes | Sources | How to resolve (no prose changed) |
+|---|---|---|
+| **Three versions of "A Note from the King" ("The devil has the world convinced they need Jesus.")** | `a-note-from-the-king.md` (2026-12-24, uploaded to `main`), `Note` (2026-11-10, PR #6), `manuscript/interludes/01-there-was-never-separation.md` (2026-11-14, PR #8) | **VARIANT / AUTHOR RULING NEEDED.** `a-note-from-the-king.md` is preserved untouched at root and copied verbatim to `manuscript/companion/notes/00-a-note-from-the-king.md`. `01-there-was-never-separation.md` is currently missing the entire Tewahedo opening sentence present in both `Note` and `a-note-from-the-king.md`, rewords 3 passages, and keeps `"The King is alive, active, and present!"` (which `a-note-from-the-king.md` omits). Author to rule which verbatim text stands for `INT-I`, whether the final exclamation stays or goes, and whether `1 Enoch 100:5` stays omitted (sourcing of Tewahedo Tabot/guardian angels and `1 Enoch 100:5` verified 2026-12-24 — see `manuscript/MANIFEST.md`). |
+
+### D. Recovery / Rebirthday sourcing clarification (PR #10 audit, 2026-12-24)
+
+- **"January 12th — The Rebirthday / Thirty days of rehab"** appears **only** in ministry site copy (`TWLD-RECOVERY.md` §C, `ThatsWhatLoveDoes.tsx`), NOT in confirmed book testimony or `TWLD-SPOKEN-ARCHIVE.md`. Treated as **OPEN / UNCONFIRMED SITE COPY** until confirmed by the author.
+- **PR #10 closed unmerged** after verifying all 4 CodeRabbit findings true (wrong nura line `~15193` vs. `13608`; conflated Rebirthday/rehab heading with reversed quote order; over-inferred prior rehab stint from teaching-in-rehab quote; and fabricated first-person quote `"I call it a miracle and do not say what it was"` — corrected in `TWLD-TIMELINE.md` §6 using the actual verbatim words from `TWLD-SPOKEN-2026-11-10.md:49`).
+
+---
+
 *The truth didn't contradict itself. The filing did. This puts the files back where they belong so the truth can be read straight.*
