@@ -42,9 +42,9 @@ All four open PRs were content-only additions. None edited or deleted existing m
 | PR | Content | Disposition | Integration status after merge |
 |---|---|---|---|
 | **#5** | `thats-what-love-does-book-bible.md` | Merged into `main` | Governing target/reference, but its status report is stale and its outline conflicts with the newer later-chapter draft. |
-| **#4** | `CHEK:NOTES` — 17 Notes from the King | Merged into `main` | Preserved as an uploaded source snapshot. It is a near-duplicate of Notes I–XVII in `NOTES-FROM-THE-KING-WEBSITE.md`, with mostly punctuation/typography differences. It adds no clearly new note. |
+| **#4** | `CHEK-NOTES.txt` — 17 Notes from the King | Merged into `main` | Preserved as an uploaded source snapshot. It is a near-duplicate of Notes I–XVII in `NOTES-FROM-THE-KING-WEBSITE.md`, with mostly punctuation/typography differences. It adds no clearly new note. |
 | **#1** | `TWLD-INTERLUDE-THE-THIEF.md` and `TWLD-TIMELINE.md` | Merged into `main` | Both are working material. Neither is integrated into the read-aloud manuscript or approved as final canon. |
-| **#3** | `Insructions` — website/platform directives | Merged into `main` | Platform reference only. It is not book content, and this repository contains no website implementation to audit against it. |
+| **#3** | `Instructions.md` — website/platform directives | Merged into `main` | Platform reference only. It is not book content, and this repository contains no website implementation to audit against it. |
 
 **Current PR state:** no open pull requests remained after the merges.
 
@@ -66,7 +66,7 @@ The repository is a document archive, not a manuscript build system. There are 1
 | `TWLD-INTERLUDE-THE-THIEF.md` | New Dismas/Harrowing dramatic draft with source notes | **Unintegrated imaginative draft** | Contains invented dialogue and scenes. It conflicts with the stated “no words in His mouth or His head” rule unless the author grants a specific exception. |
 | `TWLD-NOTES-FROM-THE-KING.md` | 22 archived records containing raw dictation, AI responses, written-up versions, and unrelated site/discussion material | **Raw provenance archive** | Not 22 clean, publication-ready Notes; not safe to publish wholesale as “my words only.” |
 | `NOTES-FROM-THE-KING-WEBSITE.md` | Clean reading collection of Notes I–XIX | **Best current clean Notes source** | The introduction says “Seventeen notes,” but the file actually contains 19. Placement in the book is undecided. |
-| `CHEK:NOTES` | Uploaded 17-note plain-text collection | **Redundant source snapshot** | Near-duplicate of the first 17 website Notes. Keep for provenance; do not maintain as a second editable master. |
+| `CHEK-NOTES.txt` | Uploaded 17-note plain-text collection | **Redundant source snapshot** | Near-duplicate of the first 17 website Notes. Keep for provenance; do not maintain as a second editable master. |
 | `TWLD-DECISIONS.md` | Decision log with LOCKED / SETTLED / OPEN labels | **Historical governing reference** | Some entries are stale or internally contradictory: later chapters are called unwritten; Chapter Ten's age conflicts with the newer timeline; the closer is both settled and open. |
 | `thats-what-love-does-book-bible.md` | Newly merged synthesis of concept, rules, sources, 26-chapter architecture, and missing material | **Target architecture/reference** | Its statement that Chapters 11–18 were not drafted is no longer true. Its outline also predates and duplicates later material. |
 | `TWLD-RECOVERY.md` | August recovery report and theological pressure test | **Historical reference** | It points to an external PDF and archive files that are not in this repository. Its manuscript-status statements are stale. |
@@ -74,7 +74,7 @@ The repository is a document archive, not a manuscript build system. There are 1
 | `TWLD-SPOKEN-ARCHIVE.md` | First-person dictated testimony with minimal cleanup and explicit gaps | **High-value factual source** | Contains unresolved questions, a lost car-crash account, and variants that conflict with drafted chapters. |
 | `TWLD-SAMPLE-PAIR.md` | Experimental demonstration of the age-paired device | **Placeholder/proof of concept only** | It expressly says the voice is a placeholder. Its invented writing by Jesus also needs a ruling under the interiority/speech rule. |
 | `TWLD-ARCHIVE-INDEX.md` | Index into two large Gemini Takeout archives | **External-source locator** | The raw `Nura_Master_Thread__1_.txt` and `Wife_Master_Thread__1_.txt` files are absent, so indexed records cannot be verified from this repo alone. |
-| `Insructions` | Directives for a separate website/platform | **Non-book platform reference** | Filename is misspelled, but renaming was not necessary for this audit. No platform source code is present here. |
+| `Instructions.md` | Directives for a separate website/platform | **Non-book platform reference** | Filename is misspelled, but renaming was not necessary for this audit. No platform source code is present here. |
 
 ### Material referred to but not actually present
 

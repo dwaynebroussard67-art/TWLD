@@ -27,7 +27,7 @@
 | TWLD-SPOKEN-ARCHIVE.md | source-snapshots/TWLD-SPOKEN-ARCHIVE.md | SOURCE-LOCKED | Dictated testimony with gaps |
 | TWLD-NOTES-FROM-THE-KING.md | source-snapshots/TWLD-NOTES-FROM-THE-KING.md | SOURCE-LOCKED | 22-record raw archive |
 | NOTES-FROM-THE-KING-WEBSITE.md | source-snapshots/NOTES-FROM-THE-KING-WEBSITE.md | SOURCE-LOCKED | 19-note clean reading collection (label says 17) |
-| CHEK:NOTES | source-snapshots/CHEK-NOTES.txt | SOURCE-LOCKED | 17-note duplicate; colon in name preserved in source |
+| CHEK-NOTES.txt | source-snapshots/CHEK-NOTES.txt | SOURCE-LOCKED | 17-note duplicate; colon in filename corrected (renamed 2026-12-28), content untouched |
 | TWLD-INTERLUDE-THE-THIEF.md | source-snapshots/TWLD-INTERLUDE-THE-THIEF.md | SOURCE-LOCKED | Imaginative draft, Tier 2 |
 | TWLD-SAMPLE-PAIR.md | source-snapshots/TWLD-SAMPLE-PAIR.md | PLACEHOLDER | Proof-of-concept |
 | TWLD-DECISIONS.md | reference/decisions.md | REFERENCE | Governing decisions |
@@ -35,7 +35,7 @@
 | TWLD-TIMELINE.md | reference/timeline.md | REFERENCE | Working chronology |
 | TWLD-RECOVERY.md | reference/recovery.md | REFERENCE | Historical recovery report |
 | TWLD-ARCHIVE-INDEX.md | reference/archive-index.md | REFERENCE | Points to absent Takeout archives |
-| Insructions | platform/instructions.md | REFERENCE | Platform directives; typo preserved in source |
+| Instructions.md | platform/instructions.md | REFERENCE | Platform directives; filename typo corrected (renamed 2026-12-28), content untouched |
 | README.md | reference/readme.md | REFERENCE | Author intent |
 | TWLD-WHOLE-BOOK-AUDIT.md | reference/audit.md | REFERENCE | 2026-11-10 whole-book audit |
 | Note | source-snapshots/NOTE-first-draft.md | SOURCE-LOCKED | Author's earlier draft of the first Note (PR #6, 2026-11-10). Matches `a-note-from-the-king.md` except for bold heading, closing line ("The King is alive, active, and present!"), and absence of HTML sourcing comment; kept for provenance |

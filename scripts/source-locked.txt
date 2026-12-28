@@ -1,0 +1,23 @@
+# SOURCE-LOCKED files whose byte-for-byte integrity is enforced by CI.
+# Paths are relative to the repository root. One file per line.
+# Lines starting with '#' are ignored.
+# Regenerate manifest-checksums.sha256 with: scripts/gen-checksums.sh
+TWLD-MANUSCRIPT-THE-FIRST-10.md
+TWLD-CHAPTERS-11-18.md
+THATS-WHAT-LOVE-DOES-READ-ALOUD.md
+TWLD-CLOSING-REFLECTIONS.md
+TWLD-SPOKEN-ARCHIVE.md
+TWLD-NOTES-FROM-THE-KING.md
+NOTES-FROM-THE-KING-WEBSITE.md
+CHEK-NOTES.txt
+TWLD-INTERLUDE-THE-THIEF.md
+a-note-from-the-king.md
+Note
+TWLD-SPOKEN-2026-11-10.md
+twld-conversation-archive.zip
+source-snapshots/twld-conversation-2026-12-13/README.md
+source-snapshots/twld-conversation-2026-12-13/01-raw-dictation.md
+source-snapshots/twld-conversation-2026-12-13/02-cleaned-readbacks.md
+source-snapshots/twld-conversation-2026-12-13/03-gemini-blueprint-v1.md
+source-snapshots/twld-conversation-2026-12-13/04-gemini-blueprint-v2.md
+source-snapshots/twld-conversation-2026-12-13/05-established-facts-and-open-items.md

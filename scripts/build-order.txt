@@ -1,0 +1,43 @@
+# Build order for scripts/build-read-aloud.sh (reading order).
+# One entry per line. Use "# MISSING: <description>" for not-yet-drafted sections.
+# Edit this list as chapters are written; the build is always regenerated from it.
+
+# ---- Front matter (all MISSING per MANIFEST) ----
+# MISSING: FM-a Sourcing note (two-tier labeling, in your voice)
+# MISSING: FM-b Khuba / Nura definition
+# MISSING: FM-c Disclaimer (Tier 1/2/3 choice + Ethiopia framing)
+# MISSING: FM-d How to read (which Intro II version to print)
+
+# ---- Interlude I ----
+manuscript/interludes/01-there-was-never-separation.md
+
+# ---- Chapters 1-10 (raw source: includes 2 Intro II versions + appendix) ----
+TWLD-MANUSCRIPT-THE-FIRST-10.md
+
+# ---- Chapters 11-18 (raw source: includes 2x Ch13, 3x Ch18, editor prompts) ----
+TWLD-CHAPTERS-11-18.md
+
+# ---- Missing core chapters (see OPEN-RULINGS.md) ----
+# MISSING: Ch 03 Hidden One (1 Enoch 46-48)
+# MISSING: Ch 04 Descent Through the Heavens (Ascension of Isaiah 10-11)
+# MISSING: Ch 05 Curse of Fathers (family history)
+# MISSING: Ch 07 Nazarene (new Jesus)
+# MISSING: Ch 09 Boy in the Temple (Luke 2:41-52)
+# MISSING: Ch 12 Silent Years Begin (Luke 2:52)
+# MISSING: Ch 26 Iron Doors Intercut (core cell + Harrowing)
+# MISSING: Ch 27 Fall After Rescue
+# MISSING: Ch 28 He Came Again
+# MISSING: Ch 30 Harrowing Continues
+# MISSING: Companion poetry + art
+
+# ---- Closing reflections ----
+TWLD-CLOSING-REFLECTIONS.md
+
+# ---- Companion: Notes from the King ----
+NOTES-FROM-THE-KING-WEBSITE.md
+manuscript/companion/notes/00-a-note-from-the-king.md
+
+# ---- Interludes / extra testimony ----
+TWLD-INTERLUDE-THE-THIEF.md
+TWLD-SPOKEN-ARCHIVE.md
+TWLD-SPOKEN-2026-11-10.md

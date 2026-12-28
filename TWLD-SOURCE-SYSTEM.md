@@ -10,7 +10,7 @@ Both are true. They only conflict if we edit in place. So we separate.
 
 ## 1. THE PRINCIPLE: PHOTOGRAPH vs. PAINTING
 
-Think of every verbatim file as a **photograph** of what you said on a given day. We never paint over the photograph. We hang the photograph on the wall exactly as it is — even the typo in "Insructions" stays, because it's part of the provenance.
+Think of every verbatim file as a **photograph** of what you said on a given day. We never paint over the photograph. We hang the photograph on the wall exactly as it is — the words inside are never altered without your explicit approval. (The historical filename typos "Insructions" and "CHEK:NOTES" were corrected on 2026-12-28 by renaming the files — a container change, not a change to your words; see §5.)
 
 Then we make a **new painting** — the canonical manuscript — that we *copy* from the photographs. On the painting we can, with your explicit permission per item, fix "Taleheding," correct the "took off His divinity" line per your settled kenosis ruling, apply the 44-not-46 age, and consolidate the duplicate Chapter 13s/18s. Every change is logged: *source file → canonical file, line, what changed, your approval date.*
 
@@ -29,10 +29,10 @@ These are your witnesses. We do not edit, rename, or "clean up" inside them:
 - `TWLD-SPOKEN-ARCHIVE.md` — dictated testimony with gaps/holes marked.
 - `TWLD-NOTES-FROM-THE-KING.md` — 22 raw records with AI expansion/site chatter mixed in.
 - `NOTES-FROM-THE-KING-WEBSITE.md` — clean 19-note reading collection (label says 17, actually 19).
-- `CHEK:NOTES` — 17-note upload duplicate. Keep for provenance; do not maintain as second master.
+- `CHEK-NOTES.txt` — 17-note upload duplicate. Keep for provenance; do not maintain as second master.
 - `TWLD-INTERLUDE-THE-THIEF.md` — imaginative draft with notes.
 - `TWLD-SAMPLE-PAIR.md` — placeholder proof-of-concept.
-- `TWLD-DECISIONS.md`, `thats-what-love-does-book-bible.md`, `TWLD-TIMELINE.md`, `TWLD-RECOVERY.md`, `TWLD-ARCHIVE-INDEX.md`, `Insructions`, `README.md`, `TWLD-WHOLE-BOOK-AUDIT.md`.
+- `TWLD-DECISIONS.md`, `thats-what-love-does-book-bible.md`, `TWLD-TIMELINE.md`, `TWLD-RECOVERY.md`, `TWLD-ARCHIVE-INDEX.md`, `Instructions.md`, `README.md`, `TWLD-WHOLE-BOOK-AUDIT.md`.
 
 We *do* add one file: `TWLD-WHOLE-BOOK-AUDIT.md` and this file — they are editorial, not manuscript. That's why we're allowed to write them.
 
@@ -85,10 +85,10 @@ TWLD/
 │   ├── continuity-register.md      # from audit §8 + new holes register
 │   └── sourcing-register.md
 └── platform/
-    └── instructions.md             # "Insructions" preserved; typo kept in source, display name fixed in reference
+    └── instructions.md             # "Instructions.md" preserved; typo kept in source, display name fixed in reference
 ```
 
-**Build rule:** `manuscript/build/read-aloud.md` is generated from `manuscript/chapters/` via a manifest. Nobody edits it directly. That prevents the "two competing manuscripts" problem you have now (read-aloud vs. chapters-11-18 vs. first-10).
+**Build rule:** `build/read-aloud.md` (repo root) is generated from the chapter canon via `scripts/build-read-aloud.sh` + `scripts/build-order.txt`. Nobody edits it directly. That prevents the "two competing manuscripts" problem you have now (read-aloud vs. chapters-11-18 vs. first-10).
 
 ---
 
@@ -108,11 +108,13 @@ Same process for: 34 years → clarify, 46 → 44, Bridge City 15–16 → 14, N
 
 ---
 
-## 5. NAMING CLEANUP (safe, no content change)
+## 5. NAMING CLEANUP (safe, no content change) — APPLIED 2026-12-28
 
-- Keep `Insructions` file in source-snapshots with original typo preserved. In `reference/` and `platform/` we display it as `instructions.md` with a note: "Source filename preserved with typo for provenance; this is the working copy."
-- Keep `CHEK:NOTES` (colon in filename breaks some tools) as `CHEK-NOTES.txt` in canonical companion, source snapshot untouched.
-- Promote `thats-what-love-does-book-bible.md` to `reference/book-bible.md` (lowercase → canonical) without changing its words.
+These filename corrections were applied on 2026-12-28. They change only the file *container name*, never the words inside. The historical misspellings are recorded here for provenance.
+
+- `Insructions` → `Instructions.md` (typo in filename only; the typo in the *content* is preserved untouched).
+- `CHEK:NOTES` → `CHEK-NOTES.txt` (colons in filenames break some tools/URLs; content untouched).
+- Promote `thats-what-love-does-book-bible.md` to `reference/book-bible.md` (lowercase → canonical) without changing its words. (Pending the source migration in §4, which is not yet applied.)
 
 ---
 
